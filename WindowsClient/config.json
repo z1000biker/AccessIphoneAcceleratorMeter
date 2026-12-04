@@ -1,0 +1,25 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "max_clients": 5,
+    "ping_interval": 20,
+    "ping_timeout": 10
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "accelerometer.log",
+    "format": "%(asctime)s | %(levelname)-8s | %(message)s",
+    "date_format": "%H:%M:%S"
+  },
+  "data": {
+    "expected_rate_hz": 60,
+    "buffer_size": 1000,
+    "timeout_seconds": 5.0
+  },
+  "display": {
+    "show_fps": true,
+    "show_raw_values": true,
+    "precision": 4
+  }
+}
